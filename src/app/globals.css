@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-dm-serif), ui-serif, Georgia, serif;
+}
+
+@theme {
+  /* Greens, darkest to lightest. */
+  --color-forest-deep: #142810;
+  --color-forest: #1e3418;
+  --color-pine: #2a3a20;
+  --color-moss: #2a4a22;
+  --color-leaf: #4a7838;
+
+  /* Creams, lightest to darkest. */
+  --color-cream: #f2ecd0;
+  --color-parchment: #ede8c4;
+  --color-wheat: #e8e2c4;
+  --color-sand: #d4d0b0;
+
+  --color-gold: #c8b44a;
+
+  /* Text tones. */
+  --color-olive: #5a6848;
+  --color-sage: #a8b098;
+  --color-lichen: #8a9880;
+}
+
+/* Centers content at the mockup's 1440px width with responsive side gutters. */
+@utility page-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: --spacing(6);
+
+  @variant md {
+    padding-inline: --spacing(10);
+  }
+
+  @variant lg {
+    padding-inline: --spacing(16);
+  }
+}
+
+/* Small uppercase label above section headings. */
+@utility eyebrow {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
